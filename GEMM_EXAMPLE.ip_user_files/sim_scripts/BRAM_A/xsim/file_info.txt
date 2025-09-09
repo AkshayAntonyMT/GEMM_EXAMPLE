@@ -1,0 +1,2 @@
+BRAM_A.v,verilog,xil_defaultlib,../../../../GEMM_EXAMPLE.gen/sources_1/ip/BRAM_A/sim/BRAM_A.v,incdir="D:/Vivado/2025.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v
